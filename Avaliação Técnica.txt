@@ -1,0 +1,56 @@
+Teste Avaliativo
+
+01- A Taif teve a brilhante ideia de lançar um carro chamado Marea, vendeu muito bem porém o carro acabou dando vários problemas para os donos, 
+e a Taif como pensa nos clientes vai realizar um sorteio, 
+o clientes que ganharem o sorteio ela vai dar um crédito de R$ 50,00 na compra do próximo carro, as regras do sorteio são:  
+
+ - Apenas os 15 primeiros clientes ganham, por ordem da data da venda.
+ - Apenas clientes que o número de cpf comece com o dígito 0 podem concorrer.
+ - Apenas os clientes que compraram carros de data de lançamento de 2021 concorrem.
+ - Se o cliente comprou dois carros do modelo Marea esta desclassificado.
+ 
+A empresa te contratou para realizar o desenvolvimento das consultas SQL do sorteio, abaixo está o esquema de tabela desenvolva as pesquisas:  
+
+1) Gere o script de criação das Tabelas
+2) A quantidade de vendas do carro Marea:
+3) A quantidade vendas do carro Uno por cliente:
+4) A quantidade de clientes que não efetuaram venda:
+5) Os clientes sorteados:
+
+
+2- Por último a empresa deseja que você exclua todas as vendas que não são dos clientes sorteados, sem utilizar o comando IN;
+Com base na estrutura da questão anterior:
+
+1 - Criar uma classe para cada tabela.
+2 – Criar uma funcionalidade para inserir 5 novos clientes.
+3 – Criar uma funcionalidade para inserir 5 modelos de carros novos.
+4 – Criar uma funcionalidade para inserir uma venda para os 5 novos clientes inseridos(cada um com um modelo de carro diferente).
+
+Obs: Utilizar método fictício InserirDadosBD (para inserção de dados)
+Obs: Utilizar método fictício ExecutarSql (para carregar informações do banco de dados)
+Não é necessário ter o visual de cada cadastro
+
+
+Questão 3.
+
+Delphi
+function ValidaCSTEmpresa(ACST, AEstadoEmpresa, AEstadoPessoa, ACFOP: string): Boolean;
+begin
+ Result := False;
+
+ if ((ACST = '010') and ((AEstadoEmpresa = 'PR') or (AEstadoPessoa = 'SP'))) or
+    ((ACST = '010') and ((AEstadoEmpresa = 'PR') or (AEstadoPessoa <> 'SC'))) or
+    ((ACST = '010') and ((AEstadoEmpresa = 'PR') or (AEstadoPessoa <> 'RJ'))) or
+	((ACST = '020') and ((AEstadoEmpresa <> 'SP') and (AEstadoPessoa = 'SP'))) then
+	
+   Result := True
+ else
+   Result := False;
+No código acima, adicionar uma validação para quando ACST for 020, AEstadoEmpresa <> SP e EstadoPessoa = SP retornar True.
+
+
+Questão 4.
+
+Criar uma lista com 10 Produtos , inserir no banco de dados, utilizando método fictício GravarProduto. 
+Estes produtos já poderão estar no banco, também possuem FK com PRODUTOREGRA. 
+Para cada produto mostrar mensagem para usuário.
